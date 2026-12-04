@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 04 Dec 2026 08:42:21 +0000
+Description: Skriuw desktop apt repository
+Label: Skriuw
+Origin: Skriuw
+Suite: stable
+MD5Sum:
+ ac42a66e75a92c93bf5d5055fc2b6b1c              179 Release
+ 5b08f3de079deb8e14d375878e1f82eb             1206 main/binary-amd64/Packages
+ e9a8d4f2ef52ac18e09c4ce8e6c1d925              541 main/binary-amd64/Packages.gz
+SHA1:
+ 3d6835bc02330c6630a8b9eaf26cc1f392590e70              179 Release
+ 2b0ad892718d314444bcb0df322c77d187e836f7             1206 main/binary-amd64/Packages
+ c60f12ab2986fd6f3a643dbee7ab59cb191180d5              541 main/binary-amd64/Packages.gz
+SHA256:
+ 9f920487bd990aa6d20aa45071711590f0120a982b9d8016b6db4b0d38080486              179 Release
+ ccd7e774332abd985f51a98ba2ff7228139cff8104321d2e0055a61c4795f5a4             1206 main/binary-amd64/Packages
+ 2aee54a343ba08b8a9c5674a387a4c0d64b215b70639498cf074ca85ccf2fe3a              541 main/binary-amd64/Packages.gz
+SHA512:
+ 470b83291a8bb4a9861c654a1564a982454fc5acb61b3bf90293d8293e447a3d4fcd6536aaca73e9e7bce0aadab45bb3e6df066747724caa611522b0bfc29c62              179 Release
+ 934c6f0e50aa18e7289f82347c28d4352162ea7821d24833cbcfb1204a164378962f80b424924b88cef820376510f79c359ba56abc4487ed992cacf684b4a2aa             1206 main/binary-amd64/Packages
+ c1742abbdf1c6a617a50f5368ea9944735514b2e9ba5e01383b532bd033e19121203e707de940052c24cf7bc1e969dcb85746f45f7020336d2ce8f6022766f2f              541 main/binary-amd64/Packages.gz
