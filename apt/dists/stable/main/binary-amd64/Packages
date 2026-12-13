@@ -1,0 +1,45 @@
+Package: skriuw
+Version: 0.56.10
+Architecture: amd64
+Maintainer: skriuw
+Installed-Size: 43281
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/Skriuw_0.56.10_amd64.deb
+Size: 21930884
+MD5sum: e536118a3749eedce5107a9723cd8a11
+SHA1: 7ee028916446b06364d287a8f243e407a875b517
+SHA256: 018a63cb537783292b9d9467b0f06b90ac8bc88db8a06ea0a738e07382b82eb4
+Priority: optional
+Description: (none)
+ (none)
+
+Package: skriuw
+Version: 0.56.11
+Architecture: amd64
+Maintainer: skriuw
+Installed-Size: 43285
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/Skriuw_0.56.11_amd64.deb
+Size: 21938538
+MD5sum: f0d1c1fcbadccafb020bc9bfab67ff67
+SHA1: 99c719fe280183f7ebbdc2628c43e8076dbd5eec
+SHA256: 997cea0752b18956b71acf255d284fa3be8235b389a8fc6b5960d826f70e3a9a
+Priority: optional
+Description: (none)
+ (none)
+
+Package: skriuw
+Version: 0.56.9
+Architecture: amd64
+Maintainer: skriuw
+Installed-Size: 43216
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/Skriuw_0.56.9_amd64.deb
+Size: 21912692
+MD5sum: 2fa2f12bc80d2434748396b22b6c678f
+SHA1: 118a6a39cbbbc1eea1c8b1e8f449fa4f4223061e
+SHA256: cb830d485e4216ae043aabfa401beb3b4885978746936db4a61980a053a537c5
+Priority: optional
+Description: (none)
+ (none)
+

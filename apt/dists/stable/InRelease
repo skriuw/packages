@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 13 Dec 2026 04:02:25 +0000
+Description: Skriuw desktop apt repository
+Label: Skriuw
+Origin: Skriuw
+Suite: stable
+MD5Sum:
+ f35cf9446c734d83a7a661b642ac01c2              179 Release
+ 878c748649294ea923337f8482d58f2b             1210 main/binary-amd64/Packages
+ 77f3fdab3492783e59208fca381af30b              539 main/binary-amd64/Packages.gz
+SHA1:
+ 2165a325bd04ca330f7f58855a17f167f09dec44              179 Release
+ 782487bc069726ebe728d1af18652ded42192e17             1210 main/binary-amd64/Packages
+ c45c48a142944d0830c8ed0fcdf3be3d6cc6f3be              539 main/binary-amd64/Packages.gz
+SHA256:
+ c8114062796302558a63b36c101682ced6c8e983570814e451986b4e25454d75              179 Release
+ e004c074d9369889adf26ccaf2a0aea2693693d63868fad7c7c98494ffb7db1a             1210 main/binary-amd64/Packages
+ dd29233f181093820ce04fcb57f349368288db1915e6509fe4377584492f9077              539 main/binary-amd64/Packages.gz
+SHA512:
+ 57ebe61bc736eb36a8e08067be2d65e0cc9c469cd8c526c3818dc5951cfa6b46d20e57f4906a90aeaba604449ac582ba7e300a198416a9671e70c5904a184fe8              179 Release
+ f7dc8400a3509326691a84a39eb5cde59df20445c956d311e38cc4870f71300d4120ba48d6c1a6c609ffe4dee51368ad1ec31a650f439d1fd77ccc544a16625a             1210 main/binary-amd64/Packages
+ 754beef1a0f42e30ef9bca158010fecc009fe288b6f5c447a8c8a58d53f45ee351c1e915ba159df5d422fa204db6bd47390649cd09ea962109c0a08b2434045d              539 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQS8w49Xi8S80iFpxNh3Qss+1Pg3AgUCax4Y0QAKCRB3Qss+1Pg3
+Ahp4AQD07e/W2ali0xf+BZJtJg79/k8J5jD2SO94sdVAbS5hggD/SveiBJ1DDRM0
+m3noUSXF3kX3RTRyz7rGSQqgmYVtawQ=
+=DYCy
+-----END PGP SIGNATURE-----
